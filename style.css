@@ -1,0 +1,51 @@
+/* Header */
+*{
+    margin:0%;
+    padding:0%;
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+}
+
+.logo {
+    margin: 0;
+}
+
+.navigation ul {
+    list-style-type: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.navigation ul a{
+    text-decoration: none;
+     color: rgb(83, 6, 6);
+}
+
+#theme-toggle {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 15px;
+}  
+
+.homesection{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 50px;
+}
+
+.btns{
+    font-size:20px;
+    padding:5px 10px;
+    border-radius:10px;
+    color:aquamarine;
+}
+
