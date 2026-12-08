@@ -1,13 +1,18 @@
-/* Header */
+
 *{
     margin:0%;
     padding:0%;
+}
+hr{
+    color: burlywood;
 }
 .header {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 15px 40px;
+    background-color:burlywood ;
+    height:50px;
 }
 
 .logo {
@@ -20,11 +25,25 @@
     gap: 30px;
     margin: 0;
     padding: 0;
+    
+}
+.navigation ul li{
+    border-radius: 50px;
 }
 
-.navigation ul a{
+
+.navigation ul li a{
     text-decoration: none;
      color: rgb(83, 6, 6);
+     padding:5px;
+    
+     
+}
+
+.navigation ul a:hover{
+    background-color: white;
+    
+    
 }
 
 #theme-toggle {
@@ -35,17 +54,98 @@
     font-size: 15px;
 }  
 
-.homesection{
+.home{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 20px 50px;
+    padding: 20px 30px;
 }
 
+.home div{
+
+    font-family:Arial, Helvetica, sans-serif;
+    
+}
+
+#pic{
+    border-radius:70%;
+    height:300px;
+    width:300px;
+    margin-right:100px;
+   
+}
+    
+
 .btns{
-    font-size:20px;
+    font-size:15px;
     padding:5px 10px;
     border-radius:10px;
-    color:aquamarine;
+   
+   
+    background-color: white;
+    
+}
+.btns:hover{
+    background-color: burlywood;
+}
+
+.lst {
+   list-style-type:none;
+    display:flex;
+   
+    
+}
+.lst li{
+    padding:5px 17px;
+    background-color: burlywood;
+    border-radius:60px;
+    margin-left: 10px;
+    margin-top: 5px;
+    
+}
+#aboutme{
+    padding: 20px 30px;
+}
+#aboutme p{
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    
+}
+.edu{
+    padding: 20px 30px;
+}
+
+
+.edutable{
+    border-collapse: collapse;
+    border-color: burlywood;
+    width:100%;
+    border-top: hidden;
+    border-left: hidden;
+    border-right: hidden;
+    border-bottom-color: burlywood;
+    padding: 0%;
+    justify-content:left;
+    
+    
+
+
+}
+.edutable thead {
+    background-color:burlywood ;
+    border-bottom: hidden;
+    
+    
+}
+.edutable thead th{
+    border-right:hidden;
+    justify-content:left;
+    
+}
+.edutable td{
+    padding: 10px;
+    border-right: hidden;
+    border-color: burlywood;
+    
+    
 }
 
