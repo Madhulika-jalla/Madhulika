@@ -3,20 +3,24 @@
     margin:0%;
     padding:0%;
 }
+body{
+    background-color: rgb(229, 238, 245);
+}
 hr{
-    color: burlywood;
+    color: rgb(172, 172, 201);
 }
 .header {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 15px 40px;
-    background-color:burlywood ;
+    background-color:rgb(44, 40, 77);
     height:50px;
 }
 
 .logo {
     margin: 0;
+    color:white;
 }
 
 .navigation ul {
@@ -34,14 +38,16 @@ hr{
 
 .navigation ul li a{
     text-decoration: none;
-     color: rgb(83, 6, 6);
-     padding:5px;
+    color: rgb(255, 255, 255);
+    padding:5px;
+    border-radius: 7px;
+    transition: 0.5s;
     
      
 }
 
 .navigation ul a:hover{
-    background-color: white;
+    background-color:rgba(68, 224, 255, 0.529);
     
     
 }
@@ -61,9 +67,8 @@ hr{
     padding: 20px 30px;
 }
 
-.home div{
-
-    font-family:Arial, Helvetica, sans-serif;
+.home div p{
+    color:gray;   
     
 }
 
@@ -71,7 +76,7 @@ hr{
     border-radius:70%;
     height:300px;
     width:300px;
-    margin-right:100px;
+    margin-right:125px;
    
 }
     
@@ -86,7 +91,7 @@ hr{
     
 }
 .btns:hover{
-    background-color: burlywood;
+    background-color: rgb(195, 188, 255);
 }
 
 .lst {
@@ -97,7 +102,7 @@ hr{
 }
 .lst li{
     padding:5px 17px;
-    background-color: burlywood;
+    background-color:  rgb(195, 188, 255);
     border-radius:60px;
     margin-left: 10px;
     margin-top: 5px;
@@ -107,7 +112,7 @@ hr{
     padding: 20px 30px;
 }
 #aboutme p{
-    font-family: 'Arial Narrow', Arial, sans-serif;
+    font-weight :bold;
     
 }
 .edu{
@@ -117,12 +122,12 @@ hr{
 
 .edutable{
     border-collapse: collapse;
-    border-color: burlywood;
+    border-color:rgb(44, 40, 77);
     width:100%;
     border-top: hidden;
     border-left: hidden;
     border-right: hidden;
-    border-bottom-color: burlywood;
+    border-bottom-color:rgb(44, 40, 77);
     padding: 0%;
     justify-content:left;
     
@@ -131,7 +136,7 @@ hr{
 
 }
 .edutable thead {
-    background-color:burlywood ;
+    background-color:rgb(44, 40, 77);
     border-bottom: hidden;
     
     
@@ -139,12 +144,13 @@ hr{
 .edutable thead th{
     border-right:hidden;
     justify-content:left;
+    color:white;
     
 }
 .edutable td{
     padding: 10px;
     border-right: hidden;
-    border-color: burlywood;
+    border-color:rgb(44, 40, 77);
     
     
 }
@@ -178,9 +184,10 @@ hr{
 
 .skill-card {
     padding: 25px 15px;
-    border: 1px solid #ccc;
+    border: 2px solid #ccc;
     border-radius: 12px;
     transition: 0.3s ease;
+    border-color: rgb(44, 40, 77);
    
     
 }
@@ -201,7 +208,11 @@ hr{
 .projects-section {
     padding: 40px;
 }
-
+.projects-section h2{
+    margin-bottom:10px;
+    margin-top: 0%;
+    font-size: 32px;
+}
 .projects-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -212,7 +223,12 @@ hr{
     padding: 20px;
     border: 1px solid #ccc;
     border-radius: 12px;
-    background-color:rgb(255, 220, 220);
+    background-color: rgb(201, 195, 255);
+    box-shadow: 3px 1px 9px black;
+}
+.project-card:hover{
+    transform:translatey(-5px);
+    transition: 0.5s ease-in-out;
 }
 
 .project-card img {
@@ -227,4 +243,26 @@ hr{
 
 .project-card p {
     margin-bottom: 10px;
+}
+.contact-section{
+    padding:10px 35px;
+}
+.contact-section h2{
+    font-size: 32px;
+}
+.contact-block{
+    display: flex;       
+    
+}
+.contact-block form{
+    width:45%;
+}
+.contact-block form input{
+    width:90%;
+    height:35px;
+    
+}
+.lbs{
+    gap: 10px;
+    
 }
