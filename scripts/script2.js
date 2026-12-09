@@ -1,24 +1,24 @@
 const projects = [
     {
-        imgl: "images/mad6.jpg",
+        imgl: "images/p1.png",
         name: "Expense Tracker",
         description: "Track daily expenses.",
         tech: "HTML, CSS, JS",
-        link: "images/mad6.jpg"
+        link: ""
     },
     {
-        imgl: "",
+        imgl: "images/p2.png",
         name: "Portfolio",
         description: "My personal portfolio.",
         tech: "HTML, CSS, JS",
-        link: "#"
+        link: "https://madhulika-jalla.github.io/Madhulika/"
     },
     {
-        imgl: "",
+        imgl: "images/p3.png",
         name: "SIH",
         description: "Government projects portfolio.",
         tech: "HTML, CSS, JS, Node.js",
-        link: "#"
+        link: ""
     }
 ];
 

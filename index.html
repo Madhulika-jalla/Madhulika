@@ -25,26 +25,47 @@
                     </ul>
                 </nav>
 
-                <button id="theme-toggle">Dark</button>
+                <button id="themeToggle">Dark</button>
 
             </div>
         </header>
+        <script src="scripts/script5.js"></script>
         <br>
     
         <!---home-->
-        <div class="home">
-            <div>
-            <h2>Hey! I am</h2>
-            <h1> Madhulika Jalla</h1>
-            <h2>Iam CS student and an aspiring cyber security student </h2>
-            <p>Here is a quick walk through of my learnings and interests</p>
-            <br>
-            <button class="btns">View projects</button>
-            <button class="btns">Contact me</button>
-            </div>
-            <img src="images/mad6.jpg" id="pic" width="200">
+        <section class="home" id="home">
 
-        </div>
+            <div class="home-content">
+
+                <!-- Dynamic Greeting -->
+                <h2 id="heroGreeting">Hey!</h2>
+
+                <h1>I am Madhulika Jalla</h1>
+
+                <h2>I am a CS student and an aspiring Cybersecurity enthusiast.</h2>
+
+                <p>Here is a quick walkthrough of my learnings and interests.</p>
+
+                <br>
+
+                <div class="hero-buttons">
+                    <button class="btns" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">
+                        View Projects
+                    </button>
+
+                    <button class="btns" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+                        Contact Me
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="home-image">
+                <img src="images/pfp2.jpeg" id="pic" alt="Madhulika's Profile Picture">
+            </div>
+
+        </section>
+        <script src="scripts/script4.js"></script>
         <hr>
         <div id="aboutme">
             <h1>About me</h1>
@@ -104,31 +125,51 @@
         <hr>
 
         <section class="contact-section" id="contact">
-            <h2>Contact me</h2>
-            <div class="contact-block">
-                <form id="contactform" action="#" method="post">
 
-                    <div class="lbs">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" placeholder="Your name" required><br>
-                    </div>
+            <h2>Contact Me</h2>
+            <p>Have a question? Feel free to send me a message!</p>
 
-                    <div class="lbs">
-                        <label for="email">Email</label>
-                        <input type="text" id="email" placeholder="example@gmail.com" name="email" required><br>
-                    </div>
+            <div class="contact-container">
 
-                    <div class="lbs">
-                        <label for="msg">Message</label>
-                        <textarea id="msg" name="msg" rows="4"></textarea><br>
-                    </div>
+                <!-- Contact Form -->
+                <div class="contact-form">
 
-                    <button type="submit">Send</button>             
+                    <form id="contactForm">
+
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" minlength="3" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="msg">Message</label>
+                            <textarea id="msg" name="msg" rows="5" placeholder="Write your message..." minlength="10" required></textarea>
+                        </div>
+
+                        <button type="submit">Send Message</button>
+
+                        <!-- Validation message -->
+                        <p id="formMsg" aria-live="polite"></p>
 
                 </form>
-                <iframe src="/home/user/Documents/books/Atomic habits .pdf" title="Campus map" width="50%" height="250"></iframe>
+
+                </div>
+
+                <!-- Map -->
+                <div class="contact-map">
+                    <h3>Find Me Here</h3>
+                    <img src="images/campusmap.png" alt="Campus Map">
+                </div>
+
             </div>
+
         </section>
+        <script src="scripts/script3.js"></script>
 
     </body>
 </html>

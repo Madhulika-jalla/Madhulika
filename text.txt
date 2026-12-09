@@ -1,0 +1,37 @@
+<div class="home">
+            <div>
+            <h2>Hey! I am</h2>
+            <h1> Madhulika Jalla</h1>
+            <h2>Iam CS student and an aspiring cyber security student </h2>
+            <p>Here is a quick walk through of my learnings and interests</p>
+            <br>
+            <button class="btns">View projects</button>
+            <button class="btns">Contact me</button>
+            </div>
+            <img src="images/pfp2.jpeg" id="pic" width="200">
+
+        </div>
+
+
+
+.home{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+}
+
+.home div p{
+    color:gray;   
+    
+}
+
+#pic {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    margin-right: 125px;
+    display: block;
+}
